@@ -1,2 +1,4 @@
 tfyвап
 Новая строка
+
+neww String
